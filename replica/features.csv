@@ -1,0 +1,73 @@
+feature,area,priority,original,clone,notes
+Google OAuth login,auth,must,both,no,Single owner login — no public signup needed
+Email/password login,auth,should,both,no,Fallback to email/password
+Multi-channel management,channels,must,FacelessReels,no,Each channel = niche + voice + style + social accounts
+Create channel wizard,channels,must,FacelessReels,no,3-step: niche → voice/style → connect socials
+Niche preset picker,channels,must,FacelessReels,no,Pre-load 8+ presets; allow custom niche input
+Channel detail page,channels,must,both,no,Videos list + schedule preview + stats
+Channel pause/archive,channels,should,none,no,Pause autopilot or archive a channel
+Video format selection,video,must,DigitalMaker,no,Long-form / Short / Podcast / Single Scene minimum
+AI script generation,video,must,both,no,Topic → script via LLM (Claude or GPT-4o)
+AI scene image generation,video,must,both,no,Script scenes → images via DALL-E / Flux / Stability
+AI voiceover generation,video,must,both,no,Script + voice → audio via ElevenLabs or OpenAI TTS
+Voice picker (gender + style filter),video,must,DigitalMaker,no,Filter by All/Male/Female; play sample; select
+Art style picker,video,must,FacelessReels,no,13 styles as image cards (Comic / Disney / Anime etc.)
+Caption style picker,video,must,FacelessReels,no,9 styles (Bold Stroke / Karaoke / Clarity etc.)
+Background music picker,video,should,FacelessReels,no,Preset licensed tracks + custom upload
+Effects — glitch,video,could,FacelessReels,no,Chromatic distortion overlay
+Effects — animated hook,video,could,FacelessReels,no,5s motion video for first scene
+Caption auto-timing,video,must,both,no,Captions synced to voiceover
+Video assembly (MP4),video,must,both,no,Scenes + audio + captions → final MP4 via FFmpeg or service
+Video generation progress UI,video,must,both,no,Step-by-step progress (Script→Scenes→Voice→Assemble)
+Video preview player,video,must,both,no,In-app player with scene scrubbing
+Scene regeneration,video,should,DigitalMaker,no,Re-generate a single scene image without redoing the whole video
+Video download,video,must,both,no,Download final MP4
+Video thumbnail generation,video,should,DigitalMaker,no,3 auto-generated thumbnails from title
+Faceless channel database,research,must,DigitalMaker,no,1000+ channels; YouTube data sourced via YouTube Data API
+Faceless Finder search,research,must,DigitalMaker,no,Search by channel name or keyword
+Faceless Finder niche filter,research,must,DigitalMaker,no,Filter by niche dropdown
+Faceless Finder platform tabs,research,must,DigitalMaker,no,YouTube / Instagram tabs
+Faceless Finder sort,research,must,DigitalMaker,no,Sort by subscribers / monthly views / upload frequency
+Channel stat cards,research,must,DigitalMaker,no,Subs + monthly views + upload freq + avg length + ad rate
+Monetization confirmed tag,research,should,DigitalMaker,no,Flag channels with confirmed monetization
+Affiliate tag on channel,research,could,DigitalMaker,no,Show affiliate partnerships (Epidemic Sound etc.)
+Make video CTA from channel card,research,must,DigitalMaker,no,Deep link → Video Maker with niche pre-filled
+Trend Finder — niche growth list,research,must,DigitalMaker,no,20+ niches ranked by % growth; rebuilt weekly
+Trend Finder — keyword search,research,must,DigitalMaker,no,Search any topic; show rising/steady/fading
+Trend Finder — region filter,research,should,DigitalMaker,no,Worldwide or by country
+Trend Finder — timeframe filter,research,should,DigitalMaker,no,Past 12 months default
+Niche interest chart (12 months),research,should,DigitalMaker,no,Line chart per niche
+Related rising searches,research,should,DigitalMaker,no,What viewers are starting to search alongside this niche
+Outlier Finder,research,could,DigitalMaker,no,Videos getting many times their channel's usual views
+Make video CTA from trend,research,must,DigitalMaker,no,Deep link → Video Maker with topic pre-filled
+Content calendar — week view,scheduler,must,DigitalMaker,no,7-day grid with post slots
+Content calendar — month view,scheduler,should,DigitalMaker,no,Month grid overview
+Content calendar — list view,scheduler,should,DigitalMaker,no,Upcoming posts in a list
+Drag-and-drop scheduling,scheduler,should,DigitalMaker,no,Drag video from media library onto calendar slot
+Media library sidebar,scheduler,must,DigitalMaker,no,All ready videos available to schedule
+Schedule post — YouTube,scheduler,must,both,no,Post to YouTube at a set time
+Schedule post — Instagram,scheduler,must,both,no,Post to Instagram at a set time
+Post now option,scheduler,must,both,no,Publish immediately without scheduling
+Caption / description editor per post,scheduler,must,both,no,Edit title + caption before posting
+Post status tracking,scheduler,must,both,no,Pending / Posted / Failed per platform
+Post retry on failure,scheduler,should,both,no,Retry a failed post
+Auto-pilot per channel,scheduler,should,DigitalMaker,no,Topic pool + frequency → auto generate + post
+Auto-pilot topic pool,scheduler,should,DigitalMaker,no,List of topics Autopilot cycles through
+Settings — profile,settings,must,DigitalMaker,no,Name + email + password
+Settings — connected accounts (YouTube),settings,must,both,no,OAuth connect/disconnect YouTube per channel
+Settings — connected accounts (Instagram),settings,must,both,no,OAuth connect/disconnect Instagram per channel
+Settings — API keys,settings,should,DigitalMaker,no,Create named keys for Claude MCP / external tools
+Settings — usage,settings,should,DigitalMaker,no,Video minutes used + AI credits + posts made
+Settings — AI Connector (Claude MCP),settings,could,DigitalMaker,no,MCP server URL for Claude integration
+AI Avatar video,video,skip,DigitalMaker,no,Out of scope
+Whiteboard animation,video,skip,DigitalMaker,no,Out of scope
+Documentary format,video,skip,DigitalMaker,no,Could add in V2
+Multiple languages,video,could,DigitalMaker,no,V2
+3D animated films,video,skip,DigitalMaker,no,Out of scope
+Digital products (ebooks/planners),products,skip,DigitalMaker,no,Out of scope
+Multi-tenant / other users signing up,platform,skip,both,no,Personal use only in V1
+Billing / plans / paywalls,platform,skip,both,no,Personal use — no billing needed
+Team seats,platform,skip,DigitalMaker,no,Solo owner in V1
+Prompt Maker,tools,could,DigitalMaker,no,Nice to have later
+Image Maker standalone,tools,could,DigitalMaker,no,Could add for thumbnails
+Website builder,tools,skip,DigitalMaker,no,Out of scope

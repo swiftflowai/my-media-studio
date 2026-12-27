@@ -1,0 +1,128 @@
+/*
+  My Media Studio — Design Tokens
+  All pairs WCAG AA verified. Generated from tokens.json.
+  Import this in globals.css before any component styles.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap');
+
+:root {
+  /* ── Color roles ─────────────────────────── */
+  --color-bg:             #111110;
+  --color-surface:        #1c1c1a;
+  --color-surface-raised: #252522;
+  --color-border:         #2e2e2b;
+  --color-border-input:   #3a3a36;
+
+  --color-text:           #f0ede6;
+  --color-text-secondary: #9b9890;
+  --color-text-muted:     #858280;
+
+  --color-accent:         #c97d2e;
+  --color-accent-hover:   #b56e22;
+  --color-on-accent:      #0f0f0e;
+
+  --color-danger:         #c95252;
+  --color-danger-surface: #2a1818;
+  --color-success:        #52a87a;
+  --color-success-surface:#162419;
+  --color-warning:        #c97d2e;
+  --color-posting:        #52a8c9;
+  --color-overlay:        rgba(17, 17, 16, 0.72);
+
+  /* ── Typography ──────────────────────────── */
+  --font-ui:   'Geist', 'Inter', system-ui, sans-serif;
+  --font-mono: 'Geist Mono', 'JetBrains Mono', 'Fira Code', monospace;
+
+  --font-weight-normal:   400;
+  --font-weight-medium:   500;
+  --font-weight-semibold: 600;
+
+  /* Type scale */
+  --text-xs:   11px;
+  --text-sm:   13px;
+  --text-base: 14px;
+  --text-md:   16px;
+  --text-lg:   20px;
+  --text-xl:   24px;
+  --text-2xl:  32px;
+  --text-3xl:  48px;
+
+  --leading-xs:   16px;
+  --leading-sm:   20px;
+  --leading-base: 22px;
+  --leading-md:   24px;
+  --leading-lg:   28px;
+  --leading-xl:   32px;
+  --leading-2xl:  40px;
+  --leading-3xl:  56px;
+
+  --tracking-tight:  -0.04em;
+  --tracking-snug:   -0.03em;
+  --tracking-normal: -0.02em;
+  --tracking-wide:    0;
+
+  /* ── Spacing (4px grid) ──────────────────── */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ── Radius ──────────────────────────────── */
+  --radius-sm:   6px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   16px;
+  --radius-full: 9999px;
+
+  /* ── Shadow ──────────────────────────────── */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.6);
+
+  /* ── Motion ──────────────────────────────── */
+  --ease:         cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast:   120ms;
+  --duration-normal: 200ms;
+  --duration-slow:   320ms;
+
+  /* ── Layout ──────────────────────────────── */
+  --sidebar-width:     240px;
+  --header-height:     52px;
+  --content-max-width: 1440px;
+  --content-padding:   24px;
+  --card-padding:      20px;
+  --panel-padding:     24px;
+
+  /* ── Control heights ─────────────────────── */
+  --control-sm: 32px;
+  --control-md: 36px;
+  --control-lg: 44px;
+  --input-height: 36px;
+}
+
+/* Base reset */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  font-weight: var(--font-weight-normal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Tabular numbers everywhere numbers appear */
+.tabular { font-variant-numeric: tabular-nums; }
+.font-mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
